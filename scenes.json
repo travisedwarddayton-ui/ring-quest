@@ -1,0 +1,668 @@
+{
+ "title": "THE WANDERER'S RING",
+ "subtitle": "a family journey, retold as a great tale",
+ "acts": [
+  {
+   "id": "A0",
+   "title": "Prologue \u2014 The Book of Days"
+  },
+  {
+   "id": "A1",
+   "title": "Act I \u2014 The Shire by the Sea"
+  },
+  {
+   "id": "A2",
+   "title": "Act II \u2014 The Road East"
+  },
+  {
+   "id": "A3",
+   "title": "Act III \u2014 The Iron Mill"
+  },
+  {
+   "id": "A4",
+   "title": "Act IV \u2014 The Hidden Valley"
+  },
+  {
+   "id": "A5",
+   "title": "Act V \u2014 The Cruel Pass"
+  },
+  {
+   "id": "A6",
+   "title": "Act VI \u2014 The Drowned Deep"
+  },
+  {
+   "id": "A7",
+   "title": "Act VII \u2014 The Halls of the Sea-Kings"
+  },
+  {
+   "id": "A8",
+   "title": "Epilogue \u2014 There, and Home Again"
+  }
+ ],
+ "style_suffix": ", epic high-fantasy oil painting, classic book-illustration concept art, cinematic volumetric light, painterly brushwork, hyperdetailed, atmospheric depth, muted archaic palette",
+ "scenes": [
+  {
+   "id": "S01",
+   "act": "A0",
+   "title": "The House of Memory",
+   "files": [
+    "IMG_6031",
+    "IMG_6032",
+    "IMG_6033"
+   ],
+   "hero": true,
+   "style": "an ancient candlelit study in a wizard's tower, worn leather armchairs by shelves of spellbooks and relics, mounted stag antlers, warm firelight and drifting dust",
+   "motion": "Warm candlelight flickers gently across an ancient study, dust motes drift in the air, shadows breathe on the bookshelves, slow cinematic push-in, calm, no sudden movement."
+  },
+  {
+   "id": "S02",
+   "act": "A0",
+   "title": "The Book of Songs",
+   "files": [
+    "IMG_5736",
+    "IMG_5737"
+   ],
+   "style": "an ancient illuminated manuscript of elvish songs lying open in candlelight, gilded initials, red rubrics, vellum pages glowing softly",
+   "hero": true,
+   "motion": "An illuminated manuscript lies open in candlelight, the flame sways gently, golden initials glint, shadows breathe on vellum pages, very slow push-in, reverent stillness."
+  },
+  {
+   "id": "S03",
+   "act": "A1",
+   "title": "The Ring Is Found",
+   "files": [
+    "IMG_0032",
+    "IMG_0035"
+   ],
+   "hero": true,
+   "style": "a colossal ancient bronze ring standing as a monument in a sunlit shire village square, carved hands reaching through it, golden afternoon light, banners, thatched mediterranean cottages",
+   "motion": "Golden sunlight shifts slowly across a great bronze ring monument, palm fronds sway gently, tiny villagers stroll in the background, slow orbiting cinematic camera, serene."
+  },
+  {
+   "id": "S04",
+   "act": "A1",
+   "title": "Lanes of the Shire",
+   "files": [
+    "IMG_0052",
+    "IMG_0053",
+    "IMG_0056",
+    "IMG_0057"
+   ],
+   "style": "sunlit cobbled lanes of a peaceful halfling village by the sea, whitewashed cottages with flower boxes, a round village well, olive trees, warm storybook light",
+   "hero": true,
+   "motion": "A peaceful village lane in warm sun, bunting and laundry flutter gently, distant villagers stroll, palm leaves sway, light shifts slowly, calm storybook motion."
+  },
+  {
+   "id": "S05",
+   "act": "A1",
+   "title": "Concerning Pipe-weed",
+   "files": [
+    "IMG_5731",
+    "IMG_5732",
+    "IMG_5733"
+   ],
+   "style": "a halfling's treasured collection of long carved smoking pipes on crimson velvet, churchwarden pipes of silver and briar, cozy candlelit burrow shelf",
+   "hero": true,
+   "motion": "Thin wisps of pipe smoke drift over a collection of carved pipes, candlelight flickers warmly, dust motes float, slow gentle pan, cozy and still."
+  },
+  {
+   "id": "S06",
+   "act": "A1",
+   "title": "The Old Toby Cellar",
+   "files": [
+    "IMG_5734",
+    "IMG_5735"
+   ],
+   "style": "racks of white clay and carved pipes in a hobbit smial cellar, warm lamplight, oak shelves, homely and ancient",
+   "hero": true,
+   "motion": "Lamplight sways softly over racks of clay pipes, shadows rock gently, dust drifts, slow cinematic push-in, homely quiet."
+  },
+  {
+   "id": "S07",
+   "act": "A1",
+   "title": "Market Trinkets",
+   "files": [
+    "IMG_0064",
+    "IMG_0065",
+    "IMG_0072"
+   ],
+   "style": "a shire market stall of painted elven ceramics and small carved charms, lizards and mermaids of glazed clay, festive canopy, warm afternoon glow",
+   "hero": true,
+   "motion": "A market canopy ripples in a light breeze, hanging charms glint and sway slightly, warm light shifts, gentle drifting camera, festive calm."
+  },
+  {
+   "id": "S08",
+   "act": "A1",
+   "title": "The Long-Expected Party",
+   "files": [
+    "IMG_0066"
+   ],
+   "hero": true,
+   "style": "a grand festival tent at a halfling birthday party at night, acrobats and tumblers forming a tower under lantern strings, red velvet curtains, magical golden light",
+   "motion": "Acrobats sway and balance in a lantern-lit festival tent, fairy lights twinkle, curtains ripple softly, confetti drifts, slow cinematic dolly forward, joyful and warm."
+  },
+  {
+   "id": "S09",
+   "act": "A1",
+   "title": "Last Errands",
+   "files": [
+    "IMG_0076",
+    "IMG_0077",
+    "IMG_0078",
+    "IMG_0073"
+   ],
+   "style": "little shopfronts of a halfling village: a sweet-shop of colored candies, a candlelit tavern with a chalkboard of ales, an outfitter's with travel cloaks, bunting over the lane",
+   "hero": true,
+   "motion": "Lanterns flicker over little shopfronts, bunting sways, a cloaked figure passes in the background, candlelight glows in windows, slow lateral drift."
+  },
+  {
+   "id": "S10",
+   "act": "A1",
+   "title": "Leaving the Shire",
+   "files": [
+    "IMG_0074"
+   ],
+   "style": "a narrow stone alley leading out of a halfling village at dusk, long shadows, a lone lantern, the road going ever on",
+   "hero": true,
+   "motion": "Dusk deepens in a narrow stone alley, a lone lantern flickers, long shadows stretch slowly, leaves skitter along cobbles, slow push toward the road beyond."
+  },
+  {
+   "id": "S11",
+   "act": "A2",
+   "title": "The Watchers on the Road",
+   "files": [
+    "IMG_4259",
+    "IMG_4260"
+   ],
+   "style": "ancient weathered stone statues of cherub guardians on mossy plinths beside a hedge-lined road, overcast northern light, mysterious and silent",
+   "hero": true,
+   "motion": "Clouds drift slowly behind weathered stone guardian statues, ivy leaves tremble, light and shadow pass across their faces, very slow orbit, silent watchfulness."
+  },
+  {
+   "id": "S12",
+   "act": "A2",
+   "title": "A Village of Men",
+   "files": [
+    "IMG_4256",
+    "IMG_4257",
+    "IMG_4258",
+    "IMG_4261"
+   ],
+   "style": "curiosities of a northern village of men: painted toy windmills, rows of enameled tankards, a tall red iron post-box like a sentry, an old black bicycle against a green timber wall, folk-tale charm",
+   "hero": true,
+   "motion": "Painted toy windmills spin slowly on a shelf, light glints on rows of tankards, a breeze stirs dust in the lane, gentle whimsical motion, folk-tale charm."
+  },
+  {
+   "id": "S13",
+   "act": "A2",
+   "title": "The Prancing Pony",
+   "files": [
+    "IMG_4388",
+    "IMG_5327"
+   ],
+   "strength": 0.7,
+   "style": "the warm interior of a coaching inn: a deep crimson couch by arched windows at sunset, a carafe of spring water on a marble sideboard, candlelight, medieval comfort",
+   "hero": true,
+   "motion": "Firelight glow pulses warmly across an inn chamber, curtains stir, dust drifts in sunset light through arched windows, slow settling push-in, restful."
+  },
+  {
+   "id": "S14",
+   "act": "A2",
+   "title": "Dreams at the Inn",
+   "files": [
+    "IMG_4306",
+    "IMG_4307"
+   ],
+   "strength": 0.82,
+   "style": "a small hobbit traveler in a nightshirt settling to sleep in a candlelit inn chamber, wooden beams, a straw bed, moonlight through the shutters, storybook illustration, face turned away in shadow",
+   "hero": true,
+   "motion": "Moonlight through shutters, a candle flame sways low, the small sleeper breathes slowly under blankets, shadows rock gently, very slow pull-back, peaceful dream."
+  },
+  {
+   "id": "S15",
+   "act": "A2",
+   "title": "The Collector's Vault",
+   "files": [
+    "IMG_4285",
+    "IMG_4286"
+   ],
+   "style": "a strange silver-encrusted bear idol displayed under glass in a dim gallery of curiosities, treasures of a hoarding merchant-king, cold museum light",
+   "hero": true,
+   "motion": "Cold gallery light glints across a silver-encrusted idol, reflections shimmer slowly on the glass case, dust hangs in the air, slow ominous push-in."
+  },
+  {
+   "id": "S16",
+   "act": "A3",
+   "title": "Wheels of the White Hand",
+   "files": [
+    "IMG_4241",
+    "IMG_4242",
+    "IMG_4243",
+    "IMG_4244"
+   ],
+   "hero": true,
+   "style": "colossal wooden gears and cogwheels turning inside a dark industrial mill-tower, ropes and beams, dust and grain haze, ominous amber lantern light, the machinery of a wizard's industry",
+   "motion": "Massive wooden gears slowly turn and mesh inside a dark mill, dust drifts through shafts of amber light, ropes sway, camera pushes in slowly, ominous and mechanical."
+  },
+  {
+   "id": "S17",
+   "act": "A3",
+   "title": "The Machine Awakes",
+   "files": [
+    "IMG_4245",
+    "IMG_4246",
+    "IMG_4247",
+    "IMG_4248"
+   ],
+   "style": "the deep workings of an ancient mill: oak driveshafts, toothed wheels, hoists and hoppers in gloom, sparks of lantern light, foreboding industrial fantasy",
+   "hero": true,
+   "motion": "Ancient wooden machinery turns slowly, driveshafts rotate, dust sifts down through lantern light, ropes tremble, steady mechanical rhythm, foreboding."
+  },
+  {
+   "id": "S18",
+   "act": "A3",
+   "title": "The Grindstones",
+   "files": [
+    "IMG_4249",
+    "IMG_4252",
+    "IMG_4253",
+    "IMG_4254"
+   ],
+   "style": "great round millstones grinding in a timbered mill hall, flour dust in the air, iron bands and wooden cranes, heavy and relentless, dark fantasy industry",
+   "hero": true,
+   "motion": "Great millstones grind in slow rotation, flour dust drifts and settles, timber creaks and shifts subtly, amber light flickers, heavy relentless motion."
+  },
+  {
+   "id": "S19",
+   "act": "A3",
+   "title": "The Tower Mill",
+   "files": [
+    "IMG_4239",
+    "IMG_4240",
+    "IMG_4255"
+   ],
+   "style": "inside a towering windmill fortress, lattice wheels and ladders rising into darkness, a lone lantern, wind moaning through the boards",
+   "hero": true,
+   "motion": "Ropes sway gently inside a towering mill, shafts of light shift through gaps in the boards, dust motes swirl upward, slow tilt up into the dark tower."
+  },
+  {
+   "id": "S20",
+   "act": "A4",
+   "title": "The Last Homely House",
+   "files": [
+    "IMG_5567",
+    "IMG_5568",
+    "IMG_5569"
+   ],
+   "hero": true,
+   "style": "an elven riverside manor at blue dusk, warm golden windows reflected in a canal, steep slate roofs and timbered gables, the moon rising, flowers on the bank, refuge and peace",
+   "motion": "Blue dusk deepens over a riverside manor, warm windows glow and flicker, water ripples gently with reflections, leaves stir, slow cinematic drift sideways, tranquil."
+  },
+  {
+   "id": "S21",
+   "act": "A4",
+   "title": "The White Sanctum",
+   "files": [
+    "IMG_5626",
+    "IMG_5627",
+    "IMG_5634"
+   ],
+   "style": "a soaring elven sanctuary of pale carved stone, forest-column aisles, hundreds of votive candles glowing before a shrine of the Lady, rose-window light, sacred hush",
+   "hero": true,
+   "motion": "Hundreds of votive candle flames flicker softly, incense haze drifts through columns of pale stone, light pulses on carved arches, slow reverent push-in."
+  },
+  {
+   "id": "S22",
+   "act": "A4",
+   "title": "The Loremaster's Workshop",
+   "files": [
+    "IMG_5842",
+    "IMG_5843",
+    "IMG_5851"
+   ],
+   "style": "the workshop of an ancient robed loremaster: sketches on plaster walls, a hanging spiral flying-machine of sailcloth, a paddle-wheel river craft, inventions of a wise wizard, warm study light",
+   "hero": true,
+   "motion": "A sailcloth flying-machine rotates almost imperceptibly overhead, loose papers stir on the desk, warm study light flickers, slow curious drift forward."
+  },
+  {
+   "id": "S23",
+   "act": "A4",
+   "title": "Histories on the Ceiling",
+   "files": [
+    "IMG_5862",
+    "IMG_5878"
+   ],
+   "style": "painted ceiling frescoes of old kings, ships and prophets in faded reds and blues, and a weathered bronze statue of a wandering scholar in a green garden, memory made art",
+   "hero": true,
+   "motion": "Painted clouds and ships on an ancient ceiling fresco seem to drift, light passes slowly across the plaster, garden leaves flutter, contemplative slow pan."
+  },
+  {
+   "id": "S24",
+   "act": "A5",
+   "title": "Snows of the Pass",
+   "files": [
+    "IMG_5864",
+    "IMG_5865",
+    "IMG_5866"
+   ],
+   "hero": true,
+   "style": "halfling children and their snow-golems on a mountain pass in falling snow, frosted pines, blue twilight, warm scarves, a village buried in white below the peaks",
+   "motion": "Snow falls steadily over bundled children and snowmen on a mountain pass, scarves flutter in the wind, pine branches sway under snow, slow cinematic push-in, cold and wondrous."
+  },
+  {
+   "id": "S25",
+   "act": "A5",
+   "title": "The Northern Realm",
+   "files": [
+    "IMG_5868",
+    "IMG_5869",
+    "IMG_5870"
+   ],
+   "style": "fur-clad northmen and a young princess among snow-domed towers of an eastern winter city, onion cupolas under frost, festival lights in the cold, saga illustration",
+   "hero": true,
+   "motion": "Snow falls softly over fur-clad figures and onion-domed towers, festival lights twinkle, fur trim ruffles in wind, slow wondering push-in, northern hush."
+  },
+  {
+   "id": "S26",
+   "act": "A5",
+   "title": "Fire in the Cold",
+   "files": [
+    "IMG_5872",
+    "IMG_5873"
+   ],
+   "style": "a golden phoenix of flame-feathers perched upon a great gilded egg before a burnished sun-disc, hope kindled in the winter dark, radiant gold on deep crimson",
+   "hero": true,
+   "motion": "A golden phoenix shimmers with heat, its flame-feathers ripple, embers rise slowly around the gilded egg, the sun-disc glows and pulses, majestic stillness."
+  },
+  {
+   "id": "S27",
+   "act": "A5",
+   "title": "The Witch of Winter",
+   "files": [
+    "IMG_5874",
+    "IMG_5876",
+    "IMG_5877"
+   ],
+   "style": "an ice queen in a crown of frost raising her wand over a frozen court, woodcutters trudging through drifts, a snow-owl on a ledge, pale blue enchantment",
+   "hero": true,
+   "motion": "Frost sparkles drift through cold air, the ice queen's wand glows and pulses pale blue, snow settles on woodcutters trudging slowly, wintry enchantment."
+  },
+  {
+   "id": "S28",
+   "act": "A6",
+   "title": "Gates of the Deep",
+   "files": [
+    "IMG_5887",
+    "IMG_5888",
+    "IMG_5889"
+   ],
+   "style": "sunken stone gates and drowned storerooms beneath the sea, barnacled crates stamped with runes, a glowing reef window into the abyss, cold blue underwater light",
+   "hero": true,
+   "motion": "Underwater light caustics shimmer across sunken crates, small fish flit past a glowing reef window, bubbles rise slowly, drifting weightless camera."
+  },
+  {
+   "id": "S29",
+   "act": "A6",
+   "title": "The Drowned Kingdom",
+   "files": [
+    "IMG_5890",
+    "IMG_5892",
+    "IMG_5893"
+   ],
+   "hero": true,
+   "style": "vast drowned caverns of a lost kingdom, glowing kelp forests and coral pillars, an abandoned causeway winding into darkness, bioluminescent blue-green gloom",
+   "motion": "Kelp fronds wave slowly in underwater current, bioluminescent plants pulse softly, particles of sediment drift, fish shadows pass, slow cinematic glide forward, mysterious."
+  },
+  {
+   "id": "S30",
+   "act": "A6",
+   "title": "The Water-Witch",
+   "files": [
+    "IMG_5891",
+    "IMG_5885",
+    "IMG_5857"
+   ],
+   "style": "a spectral water-witch appearing in a grotto archway, violet hair and shimmering scales, enchanted machinery and lanterns in her lair, seductive and dangerous sorcery",
+   "hero": true,
+   "motion": "The water-witch's violet hair floats and sways as if underwater, her lantern glow pulses, bubbles rise through the grotto, slow hypnotic push-in, dangerous allure."
+  },
+  {
+   "id": "S31",
+   "act": "A6",
+   "title": "Trolls Turned to Stone",
+   "files": [
+    "IMG_5894",
+    "IMG_5895",
+    "IMG_5896"
+   ],
+   "hero": true,
+   "style": "great stone trolls frozen mid-grimace in a mushroom forest, red-capped toadstools sprouting from their shoulders, moss and glowing spores, dark fairy-tale forest",
+   "motion": "Glowing spores drift between huge stone troll faces, red mushrooms tremble slightly, moss sways, a firefly weaves past, very slow cinematic orbit, eerie stillness."
+  },
+  {
+   "id": "S32",
+   "act": "A6",
+   "title": "Small Folk of the Deep",
+   "files": [
+    "IMG_5897",
+    "IMG_5898",
+    "IMG_5899",
+    "IMG_5950"
+   ],
+   "style": "whimsical small folk of the deep: a blue imp drumming on toadstools, an ancient walking tree-shepherd, and a rose-pink seahorse steed of the sea-elves, playful storybook fantasy",
+   "hero": true,
+   "motion": "A blue imp taps mushroom drums, spores and bubbles drift, the pink seahorse sways gently in current, the old tree-shepherd's branches stir, playful gentle motion."
+  },
+  {
+   "id": "S33",
+   "act": "A6",
+   "title": "Visions in the Dark",
+   "files": [
+    "IMG_5882",
+    "IMG_5884"
+   ],
+   "style": "a fevered vision of southern lands: a night carnival of dragon-boats and lanterns, and a desert bazaar where a robed soothsayer proclaims doom, dreamlike and feverish",
+   "hero": true,
+   "motion": "Carnival lanterns flicker over dragon-boats rocking gently, torch flames dance in the bazaar, silks ripple, dreamlike shimmering haze, slow feverish drift."
+  },
+  {
+   "id": "S34",
+   "act": "A6",
+   "title": "Flight from the Deep",
+   "files": [
+    "IMG_5741"
+   ],
+   "hero": true,
+   "style": "wooden boats plunging down a white-water cascade into a turquoise lagoon between village docks, spray flying, escape from pursuit, kinetic adventure illustration",
+   "motion": "A wooden boat crashes through white-water rapids into a turquoise pool, spray erupts and mist drifts, water churns and flows continuously, dynamic but smooth cinematic tracking."
+  },
+  {
+   "id": "S35",
+   "act": "A6",
+   "title": "The Lady of the Fountain",
+   "files": [
+    "IMG_5811"
+   ],
+   "hero": true,
+   "style": "a golden siren statue pouring enchanted water in a turquoise fountain court, bronze mermaid guardians and leaping golden fish, the Lady's blessing upon the travelers, serene golden magic",
+   "motion": "Enchanted water pours and sparkles from a golden siren statue, ripples spread across the turquoise pool, golden fish leap gently, light shimmers, slow reverent push-in."
+  },
+  {
+   "id": "S36",
+   "act": "A7",
+   "title": "The Sea-Kings' Hall",
+   "files": [
+    "IMG_5743",
+    "IMG_5744",
+    "IMG_5745",
+    "IMG_5746"
+   ],
+   "style": "a great hall of the sea-kings: a white tall ship model under a vast ancient globe of painted oceans, banners and brass, golden hall light, pride of a maritime realm",
+   "hero": true,
+   "motion": "Banners stir high in a great hall, light glints and travels across the painted globe and the tall ship's rigging, dust glitters in sunbeams, stately slow orbit."
+  },
+  {
+   "id": "S37",
+   "act": "A7",
+   "title": "Charts of the West",
+   "files": [
+    "IMG_5762",
+    "IMG_5747"
+   ],
+   "style": "an ancient sea-chart of northern fjords beside a storm painting of a ship in towering waves, and a carved ship relic in an arched alcove, cartography of vanished voyages",
+   "hero": true,
+   "motion": "Candle glow flickers over an ancient sea-chart, the painted storm waves seem to roll and heave slowly, shadows shift on stone walls, slow studying pan."
+  },
+  {
+   "id": "S38",
+   "act": "A7",
+   "title": "Guardians of the Fleet",
+   "files": [
+    "IMG_5763",
+    "IMG_5764",
+    "IMG_5765",
+    "IMG_5784"
+   ],
+   "style": "carved wooden figureheads of the old fleet: a trident-bearing sea-king and braided-haired sea-queens, painted faces watching from the walls, solemn maritime guardians",
+   "hero": true,
+   "motion": "Shadow and lamplight pass slowly across carved figurehead faces, their painted eyes catch the light, dust drifts, solemn slow lateral track, silent guardians."
+  },
+  {
+   "id": "S39",
+   "act": "A7",
+   "title": "The Drowned King and Queen",
+   "files": [
+    "IMG_5786",
+    "IMG_5793"
+   ],
+   "style": "a crowned merman king carved in gilded wood and ship figureheads mounted high on pale walls, relics of the drowned realm, museum of a lost age",
+   "hero": true,
+   "motion": "Warm museum light shifts across a gilded merman king, reflections glide over varnished wood, dust motes hang, slow respectful push-in."
+  },
+  {
+   "id": "S40",
+   "act": "A7",
+   "title": "Relics of the Elder Days",
+   "files": [
+    "IMG_5766",
+    "IMG_5767",
+    "IMG_5770",
+    "IMG_5772"
+   ],
+   "style": "relics in crystal cases: petrified stone mushrooms, a runic celtic cross of silver serpents, the jawbone of a sea-beast on an oak shelf, wonders of the elder days",
+   "hero": true,
+   "motion": "Reflections shimmer slowly across crystal display cases, relics glint as light passes, dust drifts in the stillness, slow wandering drift between wonders."
+  },
+  {
+   "id": "S41",
+   "act": "A7",
+   "title": "The Runestones",
+   "files": [
+    "IMG_5789"
+   ],
+   "style": "carved runestones with knotwork dragons and staring masks, grey stone histories of the north, torchlit",
+   "hero": true,
+   "motion": "Torchlight flickers across carved runestones, knotwork dragons seem to writhe in the moving shadows, embers drift, slow close pan across the stone."
+  },
+  {
+   "id": "S42",
+   "act": "A7",
+   "title": "The Dragon in the Hall",
+   "files": [
+    "IMG_5797",
+    "IMG_5798"
+   ],
+   "hero": true,
+   "style": "the colossal fossil skull of a sea-dragon suspended in a grand museum atrium of carved balconies, jaws agape above the hall, awe and ancient terror, warm gallery light",
+   "motion": "Camera rises slowly toward a colossal suspended dragon skull in a grand atrium, dust glitters in light shafts, banners stir faintly, majestic slow cinematic ascent."
+  },
+  {
+   "id": "S43",
+   "act": "A7",
+   "title": "Ships in Glass",
+   "files": [
+    "IMG_5801",
+    "IMG_5802",
+    "IMG_5796"
+   ],
+   "style": "weathered models of pirate galleons and a viking longboat preserved in glass cases, red-striped hulls and square sails, the fleet of memory",
+   "hero": true,
+   "motion": "Tiny square sails stir faintly inside glass cases, reflections slide across the panes, warm light shifts over weathered hulls, slow nostalgic drift."
+  },
+  {
+   "id": "S44",
+   "act": "A7",
+   "title": "The Shipwright's Cell",
+   "files": [
+    "IMG_5773",
+    "IMG_5774",
+    "IMG_5775"
+   ],
+   "style": "a cluttered brick-vaulted shipwright's workshop, half-carved hulls, framed charts, tools and shavings, the maker of the fleet long gone, amber lantern light",
+   "hero": true,
+   "motion": "Lantern light sways in a brick-vaulted workshop, wood shavings and dust drift down, tools glint, shadows breathe on half-carved hulls, slow curious push-in."
+  },
+  {
+   "id": "S45",
+   "act": "A7",
+   "title": "The Old Captain",
+   "files": [
+    "IMG_5776",
+    "IMG_5777"
+   ],
+   "style": "a bronze bust of an old sea-captain in a flat cap set into a brick alcove, kind weathered face, keeper of the harbor's stories",
+   "hero": true,
+   "motion": "Warm light flickers across a bronze bust's weathered face, dust drifts in the alcove, shadows soften and shift, very slow push-in, quiet remembrance."
+  },
+  {
+   "id": "S46",
+   "act": "A7",
+   "title": "Odd Beasts of the Sea",
+   "files": [
+    "IMG_5790",
+    "IMG_5792"
+   ],
+   "style": "curiosities of the deep in a scholar's study: gaping shark jaws beside a grinning anglerfish imp, and a pig-snouted turtle spirit atop leather tomes, whimsical bestiary",
+   "hero": true,
+   "motion": "Whimsical light plays across shark jaws and the grinning anglerfish imp, reflections wobble on glass, dust floats, gentle comic slow zoom."
+  },
+  {
+   "id": "S47",
+   "act": "A7",
+   "title": "A Halfling's Comfort",
+   "files": [
+    "IMG_5758",
+    "IMG_5739",
+    "IMG_5738"
+   ],
+   "style": "second breakfast in a warm hall: a tall cream posset in a silver-rimmed glass on blue porcelain, honey cakes in a pantry cabinet, pink blossoms in a stone jar, hearth-light comfort",
+   "hero": true,
+   "motion": "Steam rises slowly from a tall cream posset, hearth-light flickers over blue porcelain, blossom petals tremble, warm inviting slow push-in, comfort and rest."
+  },
+  {
+   "id": "S48",
+   "act": "A7",
+   "title": "The Lanterns Rise",
+   "files": [
+    "IMG_6008",
+    "IMG_6009",
+    "IMG_6010",
+    "IMG_6011"
+   ],
+   "hero": true,
+   "style": "hundreds of white paper lanterns rising into a dramatic silver sky above dark pines, released in victory, light overcoming the storm clouds, hopeful and vast",
+   "motion": "Hundreds of glowing white lanterns rise slowly into a dramatic cloudy sky, drifting upward past dark pine trees, clouds part gently, camera tilts up slowly, triumphant and serene."
+  },
+  {
+   "id": "S49",
+   "act": "A8",
+   "title": "The Sky After",
+   "files": [
+    "IMG_6012"
+   ],
+   "style": "the last lanterns vanishing into clearing silver clouds above pines, blue sky breaking through, the quest ended, peace returning",
+   "hero": true,
+   "motion": "Storm clouds part slowly, blue sky breaks through, the last tiny lanterns dwindle upward and vanish, pine tops sway gently, serene slow tilt skyward, peace."
+  }
+ ]
+}
